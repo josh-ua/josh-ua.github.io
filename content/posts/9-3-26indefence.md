@@ -1,3 +1,8 @@
+---
+draft: true
+title: "---"
+date: 2026-04-05T00:00:00+08:00
+---
 On suffering
 -> Chaos is needed tyo grow
 -> We give life meaning; Growing a part of life
