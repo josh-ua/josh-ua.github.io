@@ -34,4 +34,4 @@ Upon taking a deeper look, *The Hellbound Heart* is about informed choices. What
 
 
 [^1]: Quotes from: Ethics of Ambiguity / Simone de Beauvoir / Open Road Integrated Media / 2018
-[^2]: Quotes from: The Hellbound Heart / CLive Barker / HarperCollins Ebooks / 2001 (ebook)
+[^2]: Quotes from: The Hellbound Heart / Clive Barker / HarperCollins Ebooks / 2001 (ebook)
